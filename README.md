@@ -124,5 +124,3 @@ Always follow your station's established emergency protocols.
 To make important reference information accessible to polar researchers even when internet connectivity is unavailable, while providing traceable answers from local documents.
 
 ---
-
-**Developed for HackNorth – Polar Librarian Project**
